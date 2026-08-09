@@ -1,6 +1,6 @@
 # 🧱 Mold Maker for SolidWorks
 
-<img width="736" height="742" alt="Screenshot 2026-08-09 174511" src="https://github.com/user-attachments/assets/f609795b-026e-467c-afe2-1c6cc019a342" />
+<img width="336" height="342" alt="Screenshot 2026-08-09 174511" src="https://github.com/user-attachments/assets/f609795b-026e-467c-afe2-1c6cc019a342" />
 
 > Create a ready-to-use **two-part silicone mold** around any part in one click.
 
