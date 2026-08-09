@@ -55,7 +55,7 @@ Done. Adjust the suppressed split if needed, then save bodies / put halves into 
 
 - Keep SolidWorks open with a Part document active
 - Split feature is created **suppressed** on purpose - so you can position the plane before cutting
-- Designed for silicone overmold / soft-skin type parts (e.g. robotic finger covers)
+- Designed for silicone overmold / soft-skin type parts
 
 ---
 
