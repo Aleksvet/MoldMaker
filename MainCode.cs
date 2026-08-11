@@ -18,10 +18,10 @@ namespace MoldMaker_by_LEX
 
         private void InitForm()
         {
-            this.Text = "🧱 Mold MakerX v0.9.5";
+            this.Text = "🧱 Mold Maker v0.9.5";
             btnCreate.Text = "✅ Create";
             btnCancel.Text = "❌ Close";
-            if (btnUndo != null) btnUndo.Text = "↩ Undo Mold";
+            if (btnUndo != null) btnUndo.Text = "↩ Undo Mold"; // not work
 
             cmbPinDir.Items.Clear();
             cmbPinDir.Items.Add("1 - X (Left-Right)");
